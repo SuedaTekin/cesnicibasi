@@ -7,7 +7,13 @@
 <meta name="description" content="Buzdolabındaki malzemelere göre 1400'den fazla Türk yemeği tarifi öneren, son kullanma tarihlerini takip eden ve alışveriş listeni reyon reyon hazırlayan mutfak asistanı.">
 <meta property="og:title" content="Çeşnicibaşı · Evde ne varsa, lezzet orada">
 <meta property="og:description" content="Dolabındakilerle 1400+ Türk yemeği tarifi bul, israfı önle, listeni hazırla.">
-<meta property="og:image" content="https://suedatekin.github.io/cesnicibasi/ekran/ana.webp">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://suedatekin.github.io/cesnicibasi/">
+<meta property="og:image" content="https://suedatekin.github.io/cesnicibasi/paylasim.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://suedatekin.github.io/cesnicibasi/">
 <meta name="theme-color" content="#0b3d2e">
 <link rel="icon" href="simge.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +40,9 @@
   .btn { display: inline-flex; align-items: center; gap: 10px; border-radius: 14px; padding: 14px 22px; font-weight: 800; text-decoration: none; font-size: 15px; }
   .btn-primary { background: var(--saffron); color: #2b1d05; }
   .btn-ghost { color: #fff; border: 1px solid rgba(255,255,255,.3); }
-  .btn svg { width: 20px; height: 20px; }
+  .play-badge { display: inline-block; line-height: 0; border-radius: 12px; }
+  .play-badge img { height: 64px; width: auto; margin: -6px 0; }
+  .play-badge:focus-visible { outline: 3px solid var(--saffron); outline-offset: 4px; }
   .soon { font-size: 13px; color: rgba(255,255,255,.65); margin-top: 14px; }
   .phones { position: relative; height: 560px; }
   .phone { position: absolute; width: 250px; border-radius: 34px; padding: 8px; background: #0a1a14;
@@ -159,10 +167,7 @@
         <h1>Evde ne varsa, <em>lezzet orada.</em></h1>
         <p class="lead">Buzdolabındaki malzemeleri ekle, Çeşnicibaşı 1400'den fazla Türk yemeği arasından hemen pişirebileceklerini bulsun. Son kullanma tarihlerini takip et, alışveriş listeni reyon reyon hazırla.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.6 2.3 13.9 12l-9.3 9.7c-.4-.2-.6-.7-.6-1.2V3.5c0-.5.2-1 .6-1.2Zm10.4 10.8 2.3 2.4-10.8 6.2 8.5-8.6Zm3.6-4.6 2.8 1.6c.8.5.8 1.3 0 1.8l-2.8 1.6-2.6-2.7 2.6-2.3Zm-12.1-6.2L17.3 8.5 15 10.9 6.5 2.3Z"/></svg>
-            Google Play'den indir
-          </a>
+          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi"><img src="google-play-rozet.png" alt="Google Play'den indirin" width="646" height="250"></a>
           <a class="btn btn-ghost" href="#ozellikler">Neler yapabilir?</a>
         </div>
         <p class="soon">Android için ücretsiz. Plus'ın ilk 7 günü ücretsiz.</p>
@@ -176,9 +181,9 @@
   <div class="hero-bottom">
     <div class="site-wrap stats">
       <div class="stat"><b>1400+</b><span>Türk yemeği tarifi</span></div>
-      <div class="stat"><b>%100</b><span>dolabına göre eşleşme</span></div>
+      <div class="stat"><b>Ücretsiz</b><span>hesap açmadan kullan</span></div>
       <div class="stat"><b>4 dil</b><span>Türkçe, İngilizce, Almanca, Arapça</span></div>
-      <div class="stat"><b>0 israf</b><span>son kullanma hatırlatmaları</span></div>
+      <div class="stat"><b>Her sabah</b><span>son kullanma hatırlatması</span></div>
     </div>
   </div>
 </div>
@@ -341,13 +346,13 @@
     <img src="simge.png" alt="">
     <h2>Bugün ne pişirsek?</h2>
     <p class="muted">Çeşnicibaşı'nı indir, dolabındakilerle başla. Afiyet olsun!</p>
-    <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi">Google Play'den indir</a>
+    <p><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi"><img src="google-play-rozet.png" alt="Google Play'den indirin" width="646" height="250" loading="lazy"></a></p>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="site-wrap">
-    <span>© 2026 Çeşnicibaşı</span>
+    <span>© 2026 Çeşnicibaşı · Google Play ve Google Play logosu Google LLC'nin ticari markalarıdır.</span>
     <nav>
       <a href="gizlilik.html">Gizlilik Politikası</a>
       <a href="hesap-silme.html">Hesap Silme</a>
